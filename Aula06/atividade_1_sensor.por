@@ -1,11 +1,11 @@
 programa {
   funcao inicio() 
   {
-    cadeia sensorleonardo
+    cadeia sensorruan
     real celsius, fahrenheit
 
-    escreva("sensorleonardo: ")
-    leia(sensorleonardo)
+    escreva("sensorruan: ")
+    leia(sensorruan)
     escreva("temperatura em celsius: ")
     leia(celsius)
     fahrenheit = (celsius * 9.0 / 5.0 + 32.0)
